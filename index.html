@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+    <h2>TravelPlanner</h2>
+</nav>
+
+<section class="hero">
+    <h1>Find Your Perfect Stay</h1>
+</section>
+
+<section class="form-section">
+    <h2>Plan Your Trip</h2>
+
+    <div class="search-form">
+        <select id="destination">
+            <option value="">Destination</option>
+            <option value="goa">Goa</option>
+            <option value="manali">Manali</option>
+            <option value="jaipur">Jaipur</option>
+            <option value="australia">Australia</option>
+            <option value="newzealand">New Zealand</option>
+        </select>
+
+        <select id="budget">
+            <option value="">Budget</option>
+            <option value="low">0 - 20k</option>
+            <option value="medium">20k - 50k</option>
+            <option value="high">50k+</option>
+        </select>
+
+        <button onclick="searchHotels()">Search</button>
+    </div>
+</section>
+
+<section class="hotel-results">
+    <h2>Available Hotels</h2>
+
+    <p id="noResult" class="no-result">No Hotels Found</p>
+
+    <div class="hotel-list">
+
+        <div class="hotel-item" data-place="goa" data-price="medium">
+            <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2100f?auto=format&fit=crop&w=800&q=80">
+            <h3>Goa Beach Resort</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p>₹30,000</p>
+            <button onclick="bookNow()">Book Now</button>
+        </div>
+
+        <div class="hotel-item" data-place="jaipur" data-price="low">
+            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80">
+            <h3>Jaipur Heritage Inn</h3>
+            <div class="stars">⭐⭐⭐</div>
+            <p>₹15,000</p>
+            <button onclick="bookNow()">Book Now</button>
+        </div>
+
+        <div class="hotel-item" data-place="manali" data-price="medium">
+            <img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=800&q=80">
+            <h3>Manali Snow View</h3>
+            <div class="stars">⭐⭐⭐⭐</div>
+            <p>₹25,000</p>
+            <button onclick="bookNow()">Book Now</button>
+        </div>
+
+        <div class="hotel-item" data-place="australia" data-price="high">
+            <img src="https://images.unsplash.com/photo-1506973035872-a4f23b60f5a4?auto=format&fit=crop&w=800&q=80">
+            <h3>Sydney Grand Hotel</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>₹70,000</p>
+            <button onclick="bookNow()">Book Now</button>
+        </div>
+
+        <div class="hotel-item" data-place="newzealand" data-price="high">
+            <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80">
+            <h3>Queenstown Lake Resort</h3>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>₹80,000</p>
+            <button onclick="bookNow()">Book Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Booking Popup -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <h3>Booking Confirmed 🎉</h3>
+        <p>Your hotel has been successfully booked!</p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
